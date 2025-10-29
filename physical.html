@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physical Health | CareMate+</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>CareMate+</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="mental.html" class="nav-link">Mental</a></li>
+                <li class="nav-item"><a href="physical.html" class="nav-link active">Physical</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
+                <li class="nav-item"><button id="mindbot-toggle" class="nav-btn">MindBot</button></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Boost Your Body</h1>
+            <p class="page-subtitle">Track your activity, nutrition, and fitness progress</p>
+        </div>
+    </section>
+
+    <!-- Activity Tracker -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Activity Tracker</h2>
+            <div class="activity-tracker">
+                <div class="activity-form">
+                    <div class="form-group">
+                        <label for="steps">Steps Today</label>
+                        <input type="number" id="steps" placeholder="Enter steps count" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="calories">Calories Burned</label>
+                        <input type="number" id="calories" placeholder="Enter calories" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="sleep">Sleep Hours</label>
+                        <input type="number" id="sleep" step="0.1" placeholder="Enter sleep hours" min="0" max="24">
+                    </div>
+                    <div class="form-group">
+                        <label for="water">Water Intake (glasses)</label>
+                        <input type="number" id="water" placeholder="Enter glasses of water" min="0">
+                    </div>
+                    <button id="save-activity" class="btn btn-primary">Save Activity</button>
+                </div>
+                <div class="activity-summary">
+                    <h3>Today's Summary</h3>
+                    <div class="summary-cards">
+                        <div class="summary-card">
+                            <div class="summary-icon">
+                                <i class="fas fa-walking"></i>
+                            </div>
+                            <div class="summary-content">
+                                <h4 id="steps-display">0</h4>
+                                <p>Steps</p>
+                            </div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="summary-content">
+                                <h4 id="calories-display">0</h4>
+                                <p>Calories</p>
+                            </div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-icon">
+                                <i class="fas fa-bed"></i>
+                            </div>
+                            <div class="summary-content">
+                                <h4 id="sleep-display">0</h4>
+                                <p>Sleep Hours</p>
+                            </div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-icon">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <div class="summary-content">
+                                <h4 id="water-display">0</h4>
+                                <p>Water Glasses</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Suggestions -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Workout Suggestions</h2>
+            <div class="workout-cards">
+                <div class="workout-card">
+                    <div class="workout-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Yoga</h3>
+                    <p>Improve flexibility and reduce stress with gentle yoga poses.</p>
+                    <button class="btn btn-outline start-workout" data-workout="yoga">Start Session</button>
+                </div>
+                <div class="workout-card">
+                    <div class="workout-icon">
+                        <i class="fas fa-walking"></i>
+                    </div>
+                    <h3>Walking</h3>
+                    <p>Boost cardiovascular health with a brisk 30-minute walk.</p>
+                    <button class="btn btn-outline start-workout" data-workout="walking">Start Session</button>
+                </div>
+                <div class="workout-card">
+                    <div class="workout-icon">
+                        <i class="fas fa-hands"></i>
+                    </div>
+                    <h3>Stretching</h3>
+                    <p>Enhance mobility and prevent injury with full-body stretches.</p>
+                    <button class="btn btn-outline start-workout" data-workout="stretching">Start Session</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Tips -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Nutrition Tips</h2>
+            <div class="nutrition-tips">
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <h3>Balanced Meals</h3>
+                        <button class="tip-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="tip-content">
+                        <p>Include a source of protein, healthy fats, and complex carbohydrates in each meal for sustained energy throughout the day.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <h3>Hydration</h3>
+                        <button class="tip-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="tip-content">
+                        <p>Drink at least 8 glasses of water daily. Add lemon, cucumber, or mint for flavor if needed. Proper hydration improves energy and cognitive function.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <h3>Mindful Eating</h3>
+                        <button class="tip-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="tip-content">
+                        <p>Eat slowly, savor each bite, and pay attention to hunger and fullness cues. Avoid distractions like TV or phones during meals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Chart -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Weekly Progress</h2>
+            <div class="progress-chart">
+                <canvas id="activity-chart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Videos -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Workout & Fitness Videos</h2>
+            <div class="videos-grid">
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/VaoV1PrYft4" title="Beginner Morning Yoga Routine" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>Beginner Morning Yoga</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/UBMk30rjy0o" title="15-Minute Home Workout" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>15-Minute Home Workout</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/g_tea8ZNk5A" title="Stretching for Better Posture" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>Stretching for Posture</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/ml6cT4AZdqI" title="Full Body Strength Training" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>Full Body Strength</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MindBot Floating Button -->
+    <div class="mindbot-floating">
+        <button id="mindbot-float" class="mindbot-btn">
+            <i class="fas fa-robot"></i>
+        </button>
+    </div>
+
+    <!-- MindBot Popup -->
+    <div id="mindbot-popup" class="mindbot-popup">
+        <div class="mindbot-header">
+            <h3>MindBot Assistant</h3>
+            <button id="mindbot-close" class="mindbot-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mindbot-body">
+            <div class="mindbot-messages" id="mindbot-messages">
+                <!-- Messages will be loaded here -->
+            </div>
+            <div class="mindbot-input">
+                <input type="text" id="mindbot-input" placeholder="Type your message...">
+                <button id="mindbot-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CareMate+</h3>
+                    <p>Your companion for mental and physical wellness journey.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="mental.html">Mental Wellness</a></li>
+                        <li><a href="physical.html">Physical Health</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> support@caremateplus.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CareMate+. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+    <script src="mindbot.js"></script>
+</body>
+</html>

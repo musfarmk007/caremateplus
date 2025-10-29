@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareMate+ | Mind & Body Wellness</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>CareMate+</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="mental.html" class="nav-link">Mental</a></li>
+                <li class="nav-item"><a href="physical.html" class="nav-link">Physical</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
+                <li class="nav-item"><button id="mindbot-toggle" class="nav-btn">MindBot</button></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to <span class="gradient-text">CareMate+</span></h1>
+                <p class="hero-subtitle">Your AI-powered Mind & Body Wellness Companion</p>
+                <p class="hero-description">Track your mental and physical health with personalized tools, guided exercises, and AI support to achieve balance in your wellness journey.</p>
+                <div class="hero-buttons">
+                    <a href="mental.html" class="btn btn-primary">Mental Wellness</a>
+                    <a href="physical.html" class="btn btn-secondary">Physical Health</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Mind Care</h3>
+                    <p>Track your mood and practice mindfulness</p>
+                </div>
+                <div class="floating-card">
+                    <i class="fas fa-running"></i>
+                    <h3>Body Care</h3>
+                    <p>Monitor activity and nutrition</p>
+                </div>
+                <div class="floating-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI Support</h3>
+                    <p>Get personalized wellness tips</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Your Wellness Toolkit</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Mood Tracker</h3>
+                    <p>Log your daily emotions and identify patterns in your mental wellbeing with our intuitive tracking system.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>AI Chat Support</h3>
+                    <p>Talk with MindBot for personalized mental health advice, coping strategies, and emotional support.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Exercise Planner</h3>
+                    <p>Create and track your fitness routines with guided workout suggestions tailored to your goals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Progress Charts</h3>
+                    <p>Visualize your wellness journey with detailed charts and insights to track your improvements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 id="streak-count">0</h3>
+                    <p>Day Streak</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="mood-count">0</h3>
+                    <p>Moods Tracked</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="activity-count">0</h3>
+                    <p>Activities Logged</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CareMate+</h3>
+                    <p>Your companion for mental and physical wellness journey.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="mental.html">Mental Wellness</a></li>
+                        <li><a href="physical.html">Physical Health</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> support@caremateplus.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CareMate+. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MINDOT HTML MUST BE AT THE VERY END, RIGHT BEFORE SCRIPTS -->
+    <!-- MindBot Floating Button -->
+    <div class="mindbot-floating">
+        <button id="mindbot-float" class="mindbot-btn">
+            <i class="fas fa-robot"></i>
+        </button>
+    </div>
+
+    <!-- MindBot Popup -->
+    <div id="mindbot-popup" class="mindbot-popup">
+        <div class="mindbot-header">
+            <h3>MindBot Assistant</h3>
+            <button id="mindbot-close" class="mindbot-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mindbot-body">
+            <div class="mindbot-messages-container">
+                <div class="mindbot-messages" id="mindbot-messages">
+                    <!-- Messages will be loaded here -->
+                </div>
+            </div>
+            <div class="mindbot-input">
+                <input type="text" id="mindbot-input" placeholder="Type your message...">
+                <button id="mindbot-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS LOADED ONLY ONCE, AT THE VERY END -->
+    <script src="script.js"></script>
+    <script src="mindbot.js"></script>
+</body>
+</html>

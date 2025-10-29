@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Wellness | CareMate+</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>CareMate+</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="mental.html" class="nav-link active">Mental</a></li>
+                <li class="nav-item"><a href="physical.html" class="nav-link">Physical</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
+                <li class="nav-item"><button id="mindbot-toggle" class="nav-btn">MindBot</button></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Nurture Your Mind</h1>
+            <p class="page-subtitle">Tools and resources for mental wellness and emotional balance</p>
+        </div>
+    </section>
+
+    <!-- Mood Tracker -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Mood Tracker</h2>
+            <div class="mood-tracker">
+                <p class="mood-instruction">How are you feeling today? Select your mood:</p>
+                <div class="mood-options">
+                    <div class="mood-option" data-mood="happy">
+                        <div class="mood-icon">
+                            <i class="fas fa-laugh"></i>
+                        </div>
+                        <span>Happy</span>
+                    </div>
+                    <div class="mood-option" data-mood="calm">
+                        <div class="mood-icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <span>Calm</span>
+                    </div>
+                    <div class="mood-option" data-mood="sad">
+                        <div class="mood-icon">
+                            <i class="fas fa-sad-tear"></i>
+                        </div>
+                        <span>Sad</span>
+                    </div>
+                    <div class="mood-option" data-mood="stressed">
+                        <div class="mood-icon">
+                            <i class="fas fa-tired"></i>
+                        </div>
+                        <span>Stressed</span>
+                    </div>
+                </div>
+                <div class="mood-history">
+                    <h3>Your Recent Moods</h3>
+                    <div id="mood-history-container" class="mood-history-container">
+                        <!-- Mood history will be displayed here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Breathing Exercise -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Breathing Exercise</h2>
+            <p class="section-subtitle">Practice the 4-7-8 breathing technique for relaxation</p>
+            <div class="breathing-exercise">
+                <div class="breathing-container">
+                    <div class="breathing-circle" id="breathing-circle">
+                        <div class="breathing-text" id="breathing-text">Click Start</div>
+                    </div>
+                </div>
+                <div class="breathing-instructions">
+                    <p>Follow the animation:</p>
+                    <ul>
+                        <li>Breathe in through your nose for 4 seconds</li>
+                        <li>Hold your breath for 7 seconds</li>
+                        <li>Exhale through your mouth for 8 seconds</li>
+                    </ul>
+                    <div class="breathing-controls">
+                        <button id="start-breathing" class="btn btn-primary">Start Exercise</button>
+                        <button id="stop-breathing" class="btn btn-secondary" disabled>Stop</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Motivational Quotes -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Daily Motivation</h2>
+            <div class="quote-container">
+                <div class="quote-card">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p id="quote-text">Click the button to get a motivational quote!</p>
+                    <button id="get-quote" class="btn btn-primary">Get New Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Videos -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Relaxation & Mindfulness Videos</h2>
+            <div class="videos-grid">
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/inpok4MKVLM" title="10-Minute Guided Meditation for Stress Relief" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>10-Minute Meditation for Stress</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/ssss7V1_eyA" title="Mindfulness for Beginners" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>Mindfulness for Beginners</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/WWloIAQpMcQ" title="Overcoming Anxiety" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>Overcoming Anxiety</h3>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/O-6f5wQXSu8" title="Sleep Meditation for Deep Sleep" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>Sleep Meditation</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MindBot Floating Button -->
+    <div class="mindbot-floating">
+        <button id="mindbot-float" class="mindbot-btn">
+            <i class="fas fa-robot"></i>
+        </button>
+    </div>
+
+    <!-- MindBot Popup -->
+    <div id="mindbot-popup" class="mindbot-popup">
+        <div class="mindbot-header">
+            <h3>MindBot Assistant</h3>
+            <button id="mindbot-close" class="mindbot-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mindbot-body">
+            <div class="mindbot-messages" id="mindbot-messages">
+                <!-- Messages will be loaded here -->
+            </div>
+            <div class="mindbot-input">
+                <input type="text" id="mindbot-input" placeholder="Type your message...">
+                <button id="mindbot-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CareMate+</h3>
+                    <p>Your companion for mental and physical wellness journey.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="mental.html">Mental Wellness</a></li>
+                        <li><a href="physical.html">Physical Health</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> support@caremateplus.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CareMate+. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="mindbot.js"></script>
+</body>
+</html>

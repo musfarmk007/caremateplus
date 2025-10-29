@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Profile | CareMate+</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>CareMate+</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="mental.html" class="nav-link">Mental</a></li>
+                <li class="nav-item"><a href="physical.html" class="nav-link">Physical</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link active">Profile</a></li>
+                <li class="nav-item"><button id="mindbot-toggle" class="nav-btn">MindBot</button></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Your Profile</h1>
+            <p class="page-subtitle">Manage your wellness journey and track your progress</p>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section class="section">
+        <div class="container">
+            <div class="profile-container">
+                <div class="profile-sidebar">
+                    <div class="profile-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h2 id="profile-name">User Name</h2>
+                    <p id="profile-email">user@example.com</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <h3 id="streak-count">0</h3>
+                            <p>Day Streak</p>
+                        </div>
+                        <div class="stat">
+                            <h3 id="mood-entries">0</h3>
+                            <p>Mood Entries</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-content">
+                    <div class="profile-section">
+                        <h2>Personal Information</h2>
+                        <form id="profile-form" class="profile-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" placeholder="Enter your full name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="age">Age</label>
+                                    <input type="number" id="age" placeholder="Enter your age" min="1" max="120">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="gender">Gender</label>
+                                    <select id="gender">
+                                        <option value="">Select</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                        <option value="other">Other</option>
+                                        <option value="prefer-not-to-say">Prefer not to say</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" placeholder="Enter your email">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="goals">Wellness Goals</label>
+                                <textarea id="goals" placeholder="Describe your wellness goals..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Save Profile</button>
+                        </form>
+                    </div>
+
+                    <div class="profile-section">
+                        <h2>Mood History</h2>
+                        <div class="mood-history">
+                            <div id="mood-history-container" class="mood-history-container">
+                                <!-- Mood history will be displayed here -->
+                            </div>
+                            <div class="mood-stats">
+                                <div class="mood-stat">
+                                    <h3>Most Common Mood</h3>
+                                    <p id="common-mood">-</p>
+                                </div>
+                                <div class="mood-stat">
+                                    <h3>Average Mood Score</h3>
+                                    <p id="avg-mood">-</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h2>Activity Summary</h2>
+                        <div class="activity-summary">
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-walking"></i>
+                                </div>
+                                <div class="summary-details">
+                                    <h3>Average Steps</h3>
+                                    <p id="avg-steps">0 steps/day</p>
+                                </div>
+                            </div>
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-fire"></i>
+                                </div>
+                                <div class="summary-details">
+                                    <h3>Average Calories</h3>
+                                    <p id="avg-calories">0 cal/day</p>
+                                </div>
+                            </div>
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-bed"></i>
+                                </div>
+                                <div class="summary-details">
+                                    <h3>Average Sleep</h3>
+                                    <p id="avg-sleep">0 hrs/night</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MindBot Floating Button -->
+    <div class="mindbot-floating">
+        <button id="mindbot-float" class="mindbot-btn">
+            <i class="fas fa-robot"></i>
+        </button>
+    </div>
+
+    <!-- MindBot Popup -->
+    <div id="mindbot-popup" class="mindbot-popup">
+        <div class="mindbot-header">
+            <h3>MindBot Assistant</h3>
+            <button id="mindbot-close" class="mindbot-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mindbot-body">
+            <div class="mindbot-messages" id="mindbot-messages">
+                <!-- Messages will be loaded here -->
+            </div>
+            <div class="mindbot-input">
+                <input type="text" id="mindbot-input" placeholder="Type your message...">
+                <button id="mindbot-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CareMate+</h3>
+                    <p>Your companion for mental and physical wellness journey.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="mental.html">Mental Wellness</a></li>
+                        <li><a href="physical.html">Physical Health</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> support@caremateplus.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CareMate+. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="mindbot.js"></script>
+</body>
+</html>
